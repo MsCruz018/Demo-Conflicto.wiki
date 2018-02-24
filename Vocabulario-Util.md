@@ -1,0 +1,1 @@
+Aqui encontraremos el vocabulario base para desarrollar el proyecto 1
